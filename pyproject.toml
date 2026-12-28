@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "wsl2-vhdx-compactor-cli"
+version = "1.0.0"
+readme = "README.md"
+requires-python = ">=3.9"
+description = "WSL2_VHDX_Compactor_CLI"
+[project.scripts]
+wsl2-vhdx-compactor-cli = "wsl2_vhdx_compactor_cli:main"
+[project.urls]
+Homepage = "https://github.com/Spaceman4u42/WSL2_VHDX_Compactor_CLI"
+Storefront = "https://Spaceman4u42.github.io"
+Funding = "https://paypal.me/JonathanDurbin111"
+Sponsor = "https://github.com/sponsors/Spaceman4u42"
